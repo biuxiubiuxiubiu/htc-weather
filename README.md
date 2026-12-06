@@ -123,3 +123,7 @@ python package.py v1.0.0 10000
 
 仅供个人学习与设备修复使用，与 HTC / AccuWeather / MET Norway 无关。
 刷机有风险，请自行备份 boot / data。
+
+## 许可证
+
+MIT License，见 [LICENSE](LICENSE)。
