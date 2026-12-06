@@ -1,0 +1,16 @@
+# build artifacts
+out/
+# generated TLS material (never commit private keys)
+certs/
+# local logs / databases
+*.log
+*.db
+*.db-wal
+*.db-shm
+# misc
+__pycache__/
+*.pyc
+*.img
+*.apk
+*.zip
+!out/.gitkeep
